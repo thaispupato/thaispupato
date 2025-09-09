@@ -2,7 +2,7 @@
 
 Meu perfil no Linkedin:
 
-<a href="https://www.linkedin.com/in/thais-pupato" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
+<a href="https://www.linkedin.com/in/thais-pupato-4a020a353" target="_blank"><img loading="lazy" src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a>
 
 - 😄 Pronouns: She/Her
 - ⚡ Fun fact: Madly in love with games and cinema
